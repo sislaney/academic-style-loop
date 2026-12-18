@@ -1,0 +1,4 @@
+interface:
+  display_name: "学术写作横向对照与盲审改写"
+  short_description: "按完整语义并排比较人写样文和 AI 草稿，结合独立盲审逐轮改写并核对原意"
+  default_prompt: "使用 $academic-style-loop 将人写样文和 AI 草稿按完整语义并排对照，依据独立盲审反馈循环修改，保留事实与引文，给我对照表、终稿和每轮结果。"
